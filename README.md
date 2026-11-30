@@ -1,85 +1,53 @@
-# 📋 Template-Anleitung
+# Filialanalyse einer Handelskette 🏬
 
-> **Für Kursteilnehmer*innen:** Diese Sektion nach dem Setup deines Projekts löschen!
-
-## So verwenden Sie dieses Template:
-Dieses Template hilft dir, dein Data Science Projekt effizient zu organisieren und zu dokumentieren. Es bietet eine gängige Struktur, um deine Arbeit zu planen, durchzuführen und zu präsentieren.
-
-### 1. Template verwenden
-Templates können in GitHub über den Button **"Use this template" -> "Create a new repository"** in der oberen rechten Ecke in ein eigenes Repository überführt werden. Nutze diese Vorlage als Inspiration und passe sie an dein Projekt an! 
-
-### 2. Projekt klonen
-Danach kannst du dein neues Repository direkt über VS Code klonen. Dazu öffnest du in VS Code die Kommando-Palette (Strg+Shift+P) bzw. (Cmd+Shift+P) auf dem Mac und gibst **"Git: Clone"** ein. Wähle dann "Clone from GitHub..." und melde dich ggf. bei GitHub an. Suche nach deinem Repository und wähle einen lokalen Ordner aus, in dem das Projekt gespeichert werden soll.
-
-### 3. Abhängigkeiten installieren
-Nachdem du das Repository geklont hast, musst du die Abhängigkeiten installieren. Öffne dazu ein neues Terminal in VS Code über die Menüleiste "Terminal"->"Neues Terminal" und führe die folgenden Befehle aus:
-
-```bash
-uv sync
-```
-
-### 4. Erweiterungen hinzufügen
-Für dieses Projekt empfehlen wir die Installation der folgenden VS Code Erweiterungen:
-- **Python** (Microsoft) - Bietet Unterstützung für Python-Entwicklung.
-- **Jupyter** (Microsoft) - Ermöglicht das Arbeiten mit Jupyter Notebooks direkt in VS Code.
-- **Even Better TOML** (tamasfe) - Verbessert die Bearbeitung von TOML-Dateien.
-- **Ruff** (Astral Software) - Ein schneller Linter für Python, der dir hilft, sauberen Code zu schreiben.
-- **Material Icon Theme** (PKief) - Verbessert die Dateisymbole in VS Code für eine bessere Übersicht.
-
-Dafür kannst du den Erweiterungs-Tab in VS Code öffnen (Symbol mit den vier Quadraten auf der linken Seitenleiste) und in die Suchleiste `@recommended` eingeben. Danach sollten dir die empfohlenen Erweiterungen angezeigt werden.
-
-### Notebooks ausführen
-Im Ordner `notebooks/` findest du ein Jupyter Notebook namens `01_exploration.ipynb`, das als Ausgangspunkt für deine Datenanalyse dient. Öffne das Notebook in VS Code und wähle oben rechts dein virtuelles Environment als Kernel aus. Führe die Zellen nacheinander aus. Wenn alles geklappt hat wird das Notebook einen Datensatz von Kaggle laden und im Ordner `data/` speichern.
-
-Von hier an kannst du mit deinem Projekt starten und die Vorlagen nach belieben anpassen.
-
-Schaue dir für weitere Informationen zum Template die Datei [docs/project.md](./docs/project.md) an.
-
-
-Für dein Projekt kannst du die folgenden Abschnitte in der `README.md` Datei anpassen, um dein Projekt zu beschreiben und zu präsentieren. Lösche anschließend diese Anleitung.
-
----
-
-# [DEIN PROJEKTTITEL HIER] 🚀
-
-> Eine kurze, prägnante Beschreibung deines Data Science Projekts in 1-2 Sätzen.
+> Management-Analyse einer US-Handelskette mit 30 Filialen (2024–2025): Welche Filialen, Sortimente und Aktionen treiben Umsatz und Marge – und wo verliert das Unternehmen Geld?
 
 ## 📊 Projektübersicht
 
-**Problemstellung:** 
-<!-- Beschreibe das Problem, das du lösen möchtest -->
+**Problemstellung:**
+Eine Handelskette mit 30 Filialen, 6 Warenkategorien und rund 49 Mio. $ Bruttoumsatz steuert ihr Geschäft bisher ohne systematische Datenanalyse. Die Geschäftsführung braucht belastbare Antworten darauf, wo Umsatz und Marge entstehen und wo sie verloren gehen.
 
-**Ziel:** 
-<!-- Was ist das Hauptziel deines Projekts? -->
+**Ziel:**
+Datenbasierte Entscheidungsgrundlagen für die Geschäftsführung schaffen. Das Projekt beantwortet folgende Geschäftsfragen:
 
-**Methoden:** 
-<!-- Welche Techniken/Algorithmen verwendest du? -->
+1. **Filialperformance:** Welche Filialen tragen die Kette, welche bremsen sie?
+2. **Sortiment & Marge:** Mit welchen Kategorien und Artikeln wird wirklich Geld verdient?
+3. **Rabatte:** Lohnen sich Aktionstage wie Black Friday – Umsatzplus gegen Margenverlust?
+4. **Saisonalität & Planung:** Wann werden Personal und Ware gebraucht?
+5. **Retouren:** Wo geht nach dem Kauf Umsatz verloren?
 
+**Methoden:**
+Datenaufbereitung und Kennzahlenberechnung mit Python (pandas), SQL-Analysen mit DuckDB, Visualisierung mit matplotlib/seaborn, Management-Dashboard mit Power BI.
 
+## 📁 Datenquelle
 
-## Setup
+Shubho, Owes Quruny (2026), „A Synthetic Multi-Store Retail Point-of-Sale Transaction Dataset in Square POS Export Format“, Mendeley Data, V1, doi: [10.17632/39xdjxgnmf.1](https://doi.org/10.17632/39xdjxgnmf.1)
 
-Klone das Repository
+- 970.838 Verkaufspositionen, 30 Filialen, 32 Artikel / 67 SKUs, 6 Kategorien
+- Zeitraum: 01.01.2024 – 31.12.2025
+- Lizenz: CC BY 4.0
+- **Hinweis:** Der Datensatz ist vollständig synthetisch (simuliert) und enthält keine echten Geschäfts- oder Kundendaten. Er bildet die Struktur realer Kassensystem-Exporte (Square POS) nach. Der Schwerpunkt dieses Projekts liegt daher auf Analyse und Geschäftsentscheidungen, nicht auf Datenbereinigung.
+
+## ⚙️ Setup
+
+Repository klonen
 ```bash
-# Repository klonen
-git clone [DEIN-REPO-LINK]
-cd [REPO-NAME]
+git clone https://github.com/mahir-guelabi/retail-filialanalyse.git
+cd retail-filialanalyse
 ```
 
-Installiere [uv](https://uv.dev) (falls noch nicht installiert) und synchronisiere die Abhängigkeiten
+Installiere [uv](https://docs.astral.sh/uv/) (falls noch nicht installiert) und synchronisiere die Abhängigkeiten
 ```bash
-# Dependencies installieren
 uv sync
 ```
+
+Daten von der oben genannten Mendeley-Seite herunterladen und alle Dateien in `data/raw/retail_pos/` ablegen.
 
 ### Ausführung
 
 Notebooks in dieser Reihenfolge ausführen:
 1. notebooks/01_exploration.ipynb
-<!--
-2. notebooks/02_preprocessing.ipynb
-3. notebooks/03_modeling.ipynb
-4. notebooks/04_results.ipynb
--->
 
+## 🛠️ Tools
 
+Python · pandas · DuckDB (SQL) · matplotlib · seaborn · Power BI · Git · uv
