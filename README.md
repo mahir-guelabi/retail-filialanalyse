@@ -22,7 +22,7 @@ Datenaufbereitung und Kennzahlenberechnung mit Python (pandas), SQL-Analysen mit
 ## 💡 Zentrale Ergebnisse
 
 ### 1. Filialperformance – Frequenz entscheidet, nicht Verkaufsleistung
-- Drei klar getrennte Filialgruppen: 6 große (Ø 2,86 Mio. $), 12 mittlere (Ø 1,58 Mio. $), 12 kleine Filialen (Ø 0,87 Mio. $).
+- Drei klar getrennte Filialgruppen: 6 große (Ø 2,86 Mio. USD), 12 mittlere (Ø 1,58 Mio. USD), 12 kleine Filialen (Ø 0,87 Mio. USD).
 - Großfilialen haben **327 % der Transaktionen** einer kleinen Filiale – bei **identischem Durchschnittsbon (≈ 81 $)** und identischer Marge (≈ 55 %).
 - Wachstum 2024 → 2025: **+5,5 %**, unabhängig von der Filialgröße. Spanne von +9,8 % (Baltimore) bis −0,1 % (Miami – einzige schrumpfende Filiale).
 
