@@ -26,6 +26,8 @@ Datenaufbereitung und Kennzahlenberechnung mit Python (pandas), SQL-Analysen mit
 - Großfilialen haben **327 % der Transaktionen** einer kleinen Filiale – bei **identischem Durchschnittsbon (≈ 81 $)** und identischer Marge (≈ 55 %).
 - Wachstum 2024 → 2025: **+5,5 %**, unabhängig von der Filialgröße. Spanne von +9,8 % (Baltimore) bis −0,1 % (Miami – einzige schrumpfende Filiale).
 
+![Nettoumsatz je Filiale](reports/figures/01_umsatz_je_filiale.png)
+
 ➡️ **Empfehlung:** Kleine Filialen über Standort, Sichtbarkeit und lokales Marketing stärken statt über Preis oder Verkaufsschulungen. Miami gezielt prüfen.
 
 ### 2. Sortiment & Marge – Umsatz und Ertrag laufen auseinander
@@ -33,12 +35,16 @@ Datenaufbereitung und Kennzahlenberechnung mit Python (pandas), SQL-Analysen mit
 - **Beauty, Accessories, Home Goods** haben 64–68 % Marge, aber zusammen nur rund 20 % Umsatzanteil.
 - **Wireless Earbuds:** 2,5 Mio. $ Umsatz bei der niedrigsten Marge im Sortiment (41,7 %).
 
+![Umsatz-Marge-Matrix der Artikel](reports/figures/02_umsatz_marge_matrix.png)
+
 ➡️ **Empfehlung:** Umsatzmix in Richtung margenstarker Kategorien verschieben (Platzierung, Cross-Selling, Bundles), Einkaufspreise der Volumenbringer nachverhandeln.
 
 ### 3. Rabatte – größter Hebel des Projekts
 - **2,67 Mio. $ Rabatt** in zwei Jahren = **10,3 % des Rohertrags**.
 - Rabatte werden nach dem Gießkannenprinzip vergeben: in allen Kategorien und Filialen nahezu identisch (≈ ein Drittel der Positionen, ≈ 16,5 % Nachlass).
 - **Kein messbarer Mehrabsatz:** Bei gleicher Bongröße ist die Stückzahl mit und ohne Rabatt identisch, der Rohertrag je Bon liegt aber 9–14 $ niedriger. Der scheinbar größere Warenkorb rabattierter Bons ist ein statistisches Artefakt.
+
+![Rohertrag je Bon mit und ohne Rabatt](reports/figures/03_rabatt_rohertrag_je_bon.png)
 
 ➡️ **Empfehlung:** Rabatte gezielt und an Bedingungen geknüpft einsetzen (z. B. Bundle- oder Mengenrabatte). Eine Halbierung würde rechnerisch rund 1,3 Mio. $ Rohertrag sichern – vorher per Filialtest absichern.
 
@@ -48,7 +54,9 @@ Datenaufbereitung und Kennzahlenberechnung mit Python (pandas), SQL-Analysen mit
 - Faktor 6 zwischen Spitzenstunde (Samstag 14 Uhr) und schwächster Stunde (werktags 19 Uhr).
 - **Super Saturday** (letzter Samstag vor Weihnachten) ist mit dem 4,5-fachen Umsatz der stärkste Tag – deutlich vor Black Friday (2,8-fach). Cyber Monday bringt im Laden nichts (0,99).
 
-➡️ **Empfehlung:** Personaleinsatz an der Wochentag-Stunden-Heatmap ausrichten, werktägliche Abendöffnung prüfen, Super Saturday als höchste Planungsstufe behandeln.
+![Heatmap Umsatz nach Wochentag und Uhrzeit](reports/figures/04_heatmap_wochentag_stunde.png)
+
+➡️ **Empfehlung:** Personaleinsatz an der Wochentag-Stunden-Heatmap ausrichten, Super Saturday als höchste Planungsstufe behandeln. Hinweis: Die Stundenwerte sind wegen des synthetischen Datensatzes ein Richtwert (siehe Datenqualität).
 
 ### 5. Retouren – kein vorrangiges Handlungsfeld
 - Retourenquote **0,80 %**, verlorener Rohertrag rund 229.000 $ – weniger als ein Zehntel der Rabattkosten.
@@ -64,6 +72,15 @@ Datenaufbereitung und Kennzahlenberechnung mit Python (pandas), SQL-Analysen mit
 | 3 | Personalplanung | Stunden von schwachen in starke Zeitfenster verlagern |
 | 4 | Frequenz kleiner Filialen | Standort- und Marketingmaßnahmen |
 | 5 | Retouren | Prozessprüfung, saisonale Kapazität |
+
+## 🔍 Datenqualität
+
+Da der Datensatz synthetisch ist, wurde er vor der Analyse systematisch geprüft (Notebook 01): Duplikate, Rechenlogik aller Beträge, Wertebereiche, Stammdaten, Bonstruktur sowie Zeit- und Kundenlogik. Ergebnis: keine Zeile musste entfernt werden. Bekannte Eigenschaften des Generators, die bei der Interpretation berücksichtigt wurden:
+
+- Alle Filialen sind auf die Zeitzone CST gebucht.
+- Kunden kaufen im Schnitt in 8 verschiedenen Filialen ein – Kundenanalysen wurden deshalb nicht durchgeführt.
+- Auffällige Uhrzeitmuster (gleichverteilte Minuten, Delle um 10 Uhr) – stundenbasierte Aussagen sind ein Richtwert.
+- Retouren sind nicht dem Originalkauf zuordenbar.
 
 ## 📁 Datenquelle
 
