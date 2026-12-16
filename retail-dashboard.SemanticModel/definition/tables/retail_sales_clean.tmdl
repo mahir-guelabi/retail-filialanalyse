@@ -313,6 +313,15 @@ table retail_sales_clean
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
+	column 'Wochentag Name' = SWITCH(retail_sales_clean[Wochentag], 0, "Mo", 1, "Di", 2, "Mi", 3, "Do", 4, "Fr", 5, "Sa", 6, "So")
+		lineageTag: 0f91e504-968e-4d04-a032-8a8dc9790071
+		summarizeBy: none
+		sortByColumn: Wochentag
+
+		changedProperty = SortByColumn
+
+		annotation SummarizationSetBy = Automatic
+
 	partition retail_sales_clean = m
 		mode: import
 		source =
