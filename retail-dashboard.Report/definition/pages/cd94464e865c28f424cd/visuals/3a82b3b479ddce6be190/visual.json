@@ -1,0 +1,135 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "3a82b3b479ddce6be190",
+  "position": {
+    "x": 959.99999999999989,
+    "y": 152.289156626506,
+    "z": 4,
+    "height": 927.22891566265048,
+    "width": 959.99999999999989,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retail_sales_clean"
+                    }
+                  },
+                  "Property": "Category"
+                }
+              },
+              "queryRef": "retail_sales_clean.Category",
+              "nativeQueryRef": "Category",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retail_sales_clean"
+                    }
+                  },
+                  "Property": "Nettoumsatz"
+                }
+              },
+              "queryRef": "retail_sales_clean.Nettoumsatz",
+              "nativeQueryRef": "Nettoumsatz"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retail_sales_clean"
+                    }
+                  },
+                  "Property": "Rohertrag"
+                }
+              },
+              "queryRef": "retail_sales_clean.Rohertrag",
+              "nativeQueryRef": "Rohertrag"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "retail_sales_clean"
+                  }
+                },
+                "Property": "Nettoumsatz"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "25d8f44aa3846d875262",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "retail_sales_clean"
+              }
+            },
+            "Property": "Category"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "210da8fb501bde0e20b8",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "retail_sales_clean"
+              }
+            },
+            "Property": "Nettoumsatz"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "84ab8d72976755572959",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "retail_sales_clean"
+              }
+            },
+            "Property": "Rohertrag"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
