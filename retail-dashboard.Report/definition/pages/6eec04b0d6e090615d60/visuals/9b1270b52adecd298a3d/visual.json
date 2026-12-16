@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "9b1270b52adecd298a3d",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "height": 394.875,
+    "width": 459,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retail_sales_clean"
+                    }
+                  },
+                  "Property": "Retourenquote"
+                }
+              },
+              "queryRef": "retail_sales_clean.Retourenquote",
+              "nativeQueryRef": "Retourenquote"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "ca14e7103004915d1515",
+  "position": {
+    "x": 459,
+    "y": 0,
+    "z": 1,
+    "height": 1080,
+    "width": 1461.375,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retail_sales_clean"
+                    }
+                  },
+                  "Property": "Monat"
+                }
+              },
+              "queryRef": "retail_sales_clean.Monat",
+              "nativeQueryRef": "Monat",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retail_sales_clean"
+                    }
+                  },
+                  "Property": "Retourenquote"
+                }
+              },
+              "queryRef": "retail_sales_clean.Retourenquote",
+              "nativeQueryRef": "Retourenquote"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "retail_sales_clean"
+                  }
+                },
+                "Property": "Retourenquote"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

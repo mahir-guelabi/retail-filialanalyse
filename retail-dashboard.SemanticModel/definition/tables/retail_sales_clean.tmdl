@@ -28,6 +28,10 @@ table retail_sales_clean
 		formatString: 0.00\ %;-0.00\ %;0.00\ %
 		lineageTag: 69999ecd-7ce4-4247-8ff8-d426032a5690
 
+	measure Retourenquote = DIVIDE(CALCULATE(COUNTROWS(retail_sales_clean), retail_sales_clean[Ist_Retoure] = TRUE()), CALCULATE(SUM(retail_sales_clean[Qty]), retail_sales_clean[Ist_Retoure] = FALSE()))
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 31182005-db34-49b1-81c4-3465d7bf6808
+
 	column Date
 		dataType: dateTime
 		formatString: General Date
