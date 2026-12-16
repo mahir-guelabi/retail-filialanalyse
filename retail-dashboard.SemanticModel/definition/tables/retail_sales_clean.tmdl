@@ -15,6 +15,19 @@ table retail_sales_clean
 		formatString: 0.00\ %;-0.00\ %;0.00\ %
 		lineageTag: 6ca334f0-44b2-4b72-af96-a941f2120a4f
 
+	measure Rabatte = -CALCULATE(SUM(retail_sales_clean[Discounts]), retail_sales_clean[Ist_Retoure] = FALSE())
+		lineageTag: 3c1c2602-ca0f-4b8e-99ed-13014e170713
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Rabatt % vom Rohertrag' = DIVIDE([Rabatte], CALCULATE([Rohertrag], retail_sales_clean[Ist_Retoure] = FALSE()))
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: ddc7f86d-ba0b-4986-a527-9cd04248451b
+
+	measure Rabattquote = DIVIDE([Rabatte], CALCULATE(SUM(retail_sales_clean[Gross Sales]), retail_sales_clean[Ist_Retoure] = FALSE()))
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 69999ecd-7ce4-4247-8ff8-d426032a5690
+
 	column Date
 		dataType: dateTime
 		formatString: General Date

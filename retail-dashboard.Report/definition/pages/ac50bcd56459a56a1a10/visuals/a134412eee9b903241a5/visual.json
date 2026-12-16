@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "a134412eee9b903241a5",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "height": 539.75903614457832,
+    "width": 923.37349397590356,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retail_sales_clean"
+                    }
+                  },
+                  "Property": "Rabatte"
+                }
+              },
+              "queryRef": "retail_sales_clean.Rabatte",
+              "nativeQueryRef": "Rabatte"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "dc146a909193d74840ea",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "retail_sales_clean"
+              }
+            },
+            "Property": "Rabatte"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

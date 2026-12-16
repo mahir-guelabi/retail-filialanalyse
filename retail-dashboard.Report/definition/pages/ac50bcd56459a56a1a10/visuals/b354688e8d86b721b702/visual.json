@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "b354688e8d86b721b702",
+  "position": {
+    "x": 996.62650602409633,
+    "y": 0,
+    "z": 1,
+    "height": 539.75903614457832,
+    "width": 923.37349397590356,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retail_sales_clean"
+                    }
+                  },
+                  "Property": "Rabatt % vom Rohertrag"
+                }
+              },
+              "queryRef": "retail_sales_clean.Rabatt % vom Rohertrag",
+              "nativeQueryRef": "Rabatt % vom Rohertrag"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "fb260e9eb6cc88cae829",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "retail_sales_clean"
+              }
+            },
+            "Property": "Rabatt % vom Rohertrag"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
