@@ -1,0 +1,185 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "4386d872b8d8318aabd2",
+  "position": {
+    "x": 9.6385542168674689,
+    "y": 163.85542168674698,
+    "z": 0,
+    "height": 915.6626506024096,
+    "width": 1910.3614457831325,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retail_sales_clean"
+                    }
+                  },
+                  "Property": "Stunde"
+                }
+              },
+              "queryRef": "retail_sales_clean.Stunde",
+              "nativeQueryRef": "Stunde",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retail_sales_clean"
+                    }
+                  },
+                  "Property": "Wochentag"
+                }
+              },
+              "queryRef": "retail_sales_clean.Wochentag",
+              "nativeQueryRef": "Wochentag",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retail_sales_clean"
+                    }
+                  },
+                  "Property": "Nettoumsatz"
+                }
+              },
+              "queryRef": "retail_sales_clean.Nettoumsatz",
+              "nativeQueryRef": "Nettoumsatz"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "FillRule": {
+                      "Input": {
+                        "Measure": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "retail_sales_clean"
+                            }
+                          },
+                          "Property": "Nettoumsatz"
+                        }
+                      },
+                      "FillRule": {
+                        "linearGradient2": {
+                          "min": {
+                            "color": {
+                              "Literal": {
+                                "Value": "'#FFFFFF'"
+                              }
+                            }
+                          },
+                          "max": {
+                            "color": {
+                              "Literal": {
+                                "Value": "'#414fb1'"
+                              }
+                            }
+                          },
+                          "nullColoringStrategy": {
+                            "strategy": {
+                              "Literal": {
+                                "Value": "'asZero'"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "data": [
+              {
+                "dataViewWildcard": {
+                  "matchingOption": 1
+                }
+              }
+            ],
+            "metadata": "retail_sales_clean.Nettoumsatz"
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f2bad50f36cc1d3e9cb1",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "retail_sales_clean"
+              }
+            },
+            "Property": "Wochentag"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "09387a2ece259e900bc8",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "retail_sales_clean"
+              }
+            },
+            "Property": "Stunde"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "edf650496971dd06d08c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "retail_sales_clean"
+              }
+            },
+            "Property": "Nettoumsatz"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
