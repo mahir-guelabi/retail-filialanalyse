@@ -1,6 +1,20 @@
 table retail_sales_clean
 	lineageTag: c6744a2e-ea2d-4548-9a7c-ded87eaa446d
 
+	measure Nettoumsatz = SUM(retail_sales_clean[Net Sales])
+		lineageTag: 9695bdd7-def8-419a-9637-32d4148034b8
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure Rohertrag = SUM(retail_sales_clean[Gross Profit])
+		lineageTag: af2dea9f-debe-4558-a1f3-66c6c3c22ded
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Marge %' = DIVIDE([Rohertrag], [Nettoumsatz])
+		formatString: 0.00\ %;-0.00\ %;0.00\ %
+		lineageTag: 6ca334f0-44b2-4b72-af96-a941f2120a4f
+
 	column Date
 		dataType: dateTime
 		formatString: General Date

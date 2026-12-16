@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "b2fc7a40510ade475750",
+  "position": {
+    "x": 0,
+    "y": 0,
+    "z": 3,
+    "height": 1079.5180722891566,
+    "width": 1287.7108433734938,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "barChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retail_sales_clean"
+                    }
+                  },
+                  "Property": "Location"
+                }
+              },
+              "queryRef": "retail_sales_clean.Location",
+              "nativeQueryRef": "Location",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retail_sales_clean"
+                    }
+                  },
+                  "Property": "Nettoumsatz"
+                }
+              },
+              "queryRef": "retail_sales_clean.Nettoumsatz",
+              "nativeQueryRef": "Nettoumsatz"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "retail_sales_clean"
+                  }
+                },
+                "Property": "Nettoumsatz"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "c1ca3ced7c15bae84216",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "retail_sales_clean"
+              }
+            },
+            "Property": "Location"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "2f830a5200ad38b7c995",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "retail_sales_clean"
+              }
+            },
+            "Property": "Nettoumsatz"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
