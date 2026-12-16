@@ -1,0 +1,300 @@
+table retail_sales_clean
+	lineageTag: c6744a2e-ea2d-4548-9a7c-ded87eaa446d
+
+	column Date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: c1397c76-7d91-477c-9f91-6ec3d6489c47
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: dfc7bd5a-cbd3-45cd-a490-079a2dd61ebe
+			defaultHierarchy: LocalDateTable_efe44953-9d9b-403f-8388-afbfe2015a39.Datumshierarchie
+
+		annotation SummarizationSetBy = Automatic
+
+	column Time
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: 6bf40215-e35b-48b7-b121-e3d0bf1d0524
+		summarizeBy: none
+		sourceColumn: Time
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column 'Time Zone'
+		dataType: string
+		lineageTag: c2e9bccb-9ac8-4f68-98d9-531bb591b62c
+		summarizeBy: none
+		sourceColumn: Time Zone
+
+		annotation SummarizationSetBy = Automatic
+
+	column Category
+		dataType: string
+		lineageTag: 227f94b3-f654-47c1-abb6-7177d10bc610
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Item
+		dataType: string
+		lineageTag: d7a1c95e-733a-4f17-8243-8d5b1f86c6f6
+		summarizeBy: none
+		sourceColumn: Item
+
+		annotation SummarizationSetBy = Automatic
+
+	column Qty
+		dataType: int64
+		formatString: 0
+		lineageTag: 74cfbf27-c0de-49a2-8f41-9dd6d12bf72d
+		summarizeBy: sum
+		sourceColumn: Qty
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Price Point Name'
+		dataType: string
+		lineageTag: 222520b3-1eaf-4c26-a5f2-ed2181d23ecb
+		summarizeBy: none
+		sourceColumn: Price Point Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column SKU
+		dataType: string
+		lineageTag: c604adbb-60af-407a-a818-2a0e5a7731ea
+		summarizeBy: none
+		sourceColumn: SKU
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unit Price'
+		dataType: double
+		lineageTag: d4776d55-e290-4e66-8e7a-385ec4e070d8
+		summarizeBy: sum
+		sourceColumn: Unit Price
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Gross Sales'
+		dataType: double
+		lineageTag: bac58ca4-fb02-4e2a-8e82-09415fc4cfd4
+		summarizeBy: sum
+		sourceColumn: Gross Sales
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Discounts
+		dataType: double
+		lineageTag: 4489e44f-6ce5-488a-b506-5ca9245fde73
+		summarizeBy: sum
+		sourceColumn: Discounts
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Net Sales'
+		dataType: double
+		lineageTag: 895a0767-96c3-47e0-8406-f708372138da
+		summarizeBy: sum
+		sourceColumn: Net Sales
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Tax
+		dataType: double
+		lineageTag: a43214b0-73a7-4c75-977c-1728d0839ba6
+		summarizeBy: sum
+		sourceColumn: Tax
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Total Collected'
+		dataType: double
+		lineageTag: 66eed509-ad2e-4f22-ad9c-071ef84a4b1a
+		summarizeBy: sum
+		sourceColumn: Total Collected
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Transaction ID'
+		dataType: string
+		lineageTag: 9f645c7a-a360-416a-bc36-1b6050b84b7f
+		summarizeBy: none
+		sourceColumn: Transaction ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Payment Method'
+		dataType: string
+		lineageTag: 4d93130b-7cc2-47dd-817f-c197d5d75c4d
+		summarizeBy: none
+		sourceColumn: Payment Method
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Device Name'
+		dataType: string
+		lineageTag: a1b2b107-9cf6-4dc1-8cf8-eb6527930745
+		summarizeBy: none
+		sourceColumn: Device Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Location
+		dataType: string
+		lineageTag: 065291e8-eb5d-4f0d-bb1d-f5d4aa93bce9
+		summarizeBy: none
+		sourceColumn: Location
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Customer ID'
+		dataType: string
+		lineageTag: 20403f88-496c-44d1-9cdc-7bc302f66d2b
+		summarizeBy: none
+		sourceColumn: Customer ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Event Type'
+		dataType: string
+		lineageTag: d9724448-04c5-4cca-bff2-6b7ff5892f5e
+		summarizeBy: none
+		sourceColumn: Event Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Unit Cost'
+		dataType: double
+		lineageTag: 843632f1-e8e5-4ebd-bdb3-3554df315a2f
+		summarizeBy: sum
+		sourceColumn: Unit Cost
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Gross Profit'
+		dataType: double
+		lineageTag: f6b2239f-c831-4a98-b9e4-f04ef377a3a5
+		summarizeBy: sum
+		sourceColumn: Gross Profit
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Jahr
+		dataType: int64
+		formatString: 0
+		lineageTag: d8ed1aed-00e5-47fe-9c32-400e260bfbc7
+		summarizeBy: sum
+		sourceColumn: Jahr
+
+		annotation SummarizationSetBy = Automatic
+
+	column Monat
+		dataType: int64
+		formatString: 0
+		lineageTag: a3ba322e-6ff7-4116-b84e-4b9c8d14e370
+		summarizeBy: sum
+		sourceColumn: Monat
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quartal
+		dataType: int64
+		formatString: 0
+		lineageTag: dfafcbaa-bb26-4e4e-84e9-d38b8059e2d7
+		summarizeBy: sum
+		sourceColumn: Quartal
+
+		annotation SummarizationSetBy = Automatic
+
+	column Wochentag
+		dataType: int64
+		formatString: 0
+		lineageTag: d77e6634-c0bc-41d2-b3da-6639d2931bfd
+		summarizeBy: sum
+		sourceColumn: Wochentag
+
+		annotation SummarizationSetBy = Automatic
+
+	column Stunde
+		dataType: int64
+		formatString: 0
+		lineageTag: 44fdcb5b-7a03-4d1b-b649-73d71d233e7d
+		summarizeBy: sum
+		sourceColumn: Stunde
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ist_Retoure
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: f71fc1f1-e396-4f92-9864-d328f347057c
+		summarizeBy: none
+		sourceColumn: Ist_Retoure
+
+		annotation SummarizationSetBy = Automatic
+
+	column Hat_Rabatt
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: e92d2b25-90d9-4595-9d4c-e42862b475e6
+		summarizeBy: none
+		sourceColumn: Hat_Rabatt
+
+		annotation SummarizationSetBy = Automatic
+
+	column Rabatt_Quote
+		dataType: double
+		lineageTag: 47f8c3ef-2962-4c8d-9e1f-b3b78531d7ed
+		summarizeBy: sum
+		sourceColumn: Rabatt_Quote
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Marge_Prozent
+		dataType: double
+		lineageTag: f054d5fd-5fe6-4d58-9d36-f5c54abff0c1
+		summarizeBy: sum
+		sourceColumn: Marge_Prozent
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition retail_sales_clean = m
+		mode: import
+		source =
+				let
+				    Quelle = Parquet.Document(File.Contents(DataPath & "retail_sales_clean.parquet"), [Compression=null, LegacyColumnNameEncoding=false, MaxDepth=null])
+				in
+				    Quelle
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

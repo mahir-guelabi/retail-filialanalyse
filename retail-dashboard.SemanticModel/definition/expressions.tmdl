@@ -1,0 +1,7 @@
+expression DataPath = "C:\Users\PC\Desktop\portfolio\retail-filialanalyse\data\processed\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: a9a08c65-2f0d-4b92-8bd5-aeb01379fb27
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+

@@ -264,3 +264,7 @@ $RECYCLE.BIN/
 data/
 *.pkl
 
+
+# Power BI (lokaler Cache und Nutzereinstellungen)
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
