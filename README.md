@@ -73,6 +73,11 @@ Datenaufbereitung und Kennzahlenberechnung mit Python (pandas), SQL-Analysen mit
 | 4 | Frequenz kleiner Filialen | Standort- und Marketingmaßnahmen |
 | 5 | Retouren | Prozessprüfung, saisonale Kapazität |
 
+### Ausblick
+- **Rabatte testen:** Die Wirkung gezielter Rabatte (z. B. Bundle- oder Mengenrabatte) zuerst in einigen Filialen testen, bevor sie in der ganzen Kette eingeführt werden.
+- **Echte Kassendaten:** Die Analyse mit realen Daten wiederholen. Der Datensatz ist synthetisch, deshalb waren Kunden- und Stundenanalysen nur eingeschränkt oder gar nicht möglich (siehe Datenqualität).
+- **Kundenanalyse:** Mit verlässlichen Kundennummern Wiederkäufer und Kundentreue untersuchen.
+
 ## 📈 Power BI Dashboard
 
 ![Dashboard Überblick](reports/figures/dashboard_1_ueberblick.png)
