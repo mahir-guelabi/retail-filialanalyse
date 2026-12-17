@@ -183,6 +183,7 @@ Notebooks in dieser Reihenfolge ausführen:
 4. `notebooks/04_rabatte.ipynb`
 5. `notebooks/05_saisonalitaet_planung.ipynb`
 6. `notebooks/06_retouren.ipynb`
+7. `notebooks/07_sql_rabatte.ipynb` – Rabattanalyse mit SQL (DuckDB), Abgleich mit Notebook 04
 
 ## 🛠️ Tools
 
