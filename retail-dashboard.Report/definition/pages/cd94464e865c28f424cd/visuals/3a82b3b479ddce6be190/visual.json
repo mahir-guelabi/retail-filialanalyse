@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "3a82b3b479ddce6be190",
   "position": {
-    "x": 959.99999999999989,
-    "y": 152.289156626506,
+    "x": 960.1875,
+    "y": 151.875,
     "z": 4,
-    "height": 927.22891566265048,
-    "width": 959.99999999999989,
+    "height": 928.125,
+    "width": 960.1875,
     "tabOrder": 4
   },
   "visual": {
@@ -83,6 +83,34 @@
         ],
         "isDefaultSort": true
       }
+    },
+    "visualContainerObjects": {
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Nettoumsatz und Rohertrag nach Kategorie'"
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "drillFilterOtherVisuals": true
   },

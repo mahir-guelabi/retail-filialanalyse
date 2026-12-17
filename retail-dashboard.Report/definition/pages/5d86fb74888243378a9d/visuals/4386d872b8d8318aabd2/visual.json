@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "4386d872b8d8318aabd2",
   "position": {
-    "x": 9.6385542168674689,
-    "y": 163.85542168674698,
+    "x": 0,
+    "y": 0,
     "z": 0,
-    "height": 915.6626506024096,
-    "width": 1910.3614457831325,
+    "height": 1080,
+    "width": 1920.375,
     "tabOrder": 0
   },
   "visual": {
@@ -46,8 +46,9 @@
                 }
               },
               "queryRef": "retail_sales_clean.Wochentag Name",
-              "nativeQueryRef": "Wochentag Name",
-              "active": true
+              "nativeQueryRef": "Wochentag",
+              "active": true,
+              "displayName": "Wochentag"
             }
           ]
         },
@@ -69,6 +70,23 @@
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "retail_sales_clean"
+                  }
+                },
+                "Property": "Wochentag Name"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
       }
     },
     "objects": {
@@ -130,6 +148,108 @@
               }
             ],
             "metadata": "retail_sales_clean.Nettoumsatz"
+          }
+        },
+        {
+          "properties": {
+            "valuesOnRow": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "textSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "24D"
+                }
+              }
+            },
+            "rowPadding": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnTotal": [
+        {
+          "properties": {
+            "applyToHeaders": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTotals": [
+        {
+          "properties": {
+            "columnSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "rowSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnFormatting": [
+        {
+          "properties": {
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "retail_sales_clean.Nettoumsatz"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Nettoumsatz nach Wochentag und Uhrzeit'"
+                }
+              }
+            }
           }
         }
       ]

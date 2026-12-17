@@ -3,10 +3,10 @@
   "name": "b2fc7a40510ade475750",
   "position": {
     "x": 0,
-    "y": 152.289156626506,
+    "y": 151.875,
     "z": 3,
-    "height": 927.22891566265048,
-    "width": 959.99999999999989,
+    "height": 928.125,
+    "width": 960.1875,
     "tabOrder": 3
   },
   "visual": {
@@ -69,6 +69,34 @@
         ],
         "isDefaultSort": true
       }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Nettoumsatz je Filiale'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "drillFilterOtherVisuals": true
   },

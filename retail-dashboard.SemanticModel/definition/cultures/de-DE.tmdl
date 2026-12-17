@@ -1,2 +1,4661 @@
 cultureInfo de-DE
 
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "retail_sale_clean": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "retail sale clean": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "retail_sales_clean": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "retail auction clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "retail transaction clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "retail deal clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "retail trade clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "retail vending clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "retail retailing clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        },
+			        {
+			          "retail selling clean": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.468
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "retail_sale_clean.date.datumshierarchie": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "datumshierarchie": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.date.jahr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie",
+			          "HierarchyLevel": "Jahr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jahr": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date jahr": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment jahr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period jahr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.date.quartal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie",
+			          "HierarchyLevel": "Quartal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quartal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date quartal": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment quartal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period quartal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.date.monat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie",
+			          "HierarchyLevel": "Monat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "monat": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date monat": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment monat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period monat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.date.tag": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "VariationSource": "Date",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Datumshierarchie",
+			          "HierarchyLevel": "Tag"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tag": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "date tag": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "date identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "date device": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "date label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "date ticket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "date tab": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "date docket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "date code": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "date chip": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.time": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Time"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "time": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "duration": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "interval": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "timetable": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "retail_sale_clean.time_zone": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Time Zone"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "time zone": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "zone": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "duration zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "interval zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "moment zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "period zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "timetable zone": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "time region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "time precinct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "precinct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "time district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.category": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Category"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "category": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "classification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "grouping": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.item": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Item"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "item": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "product": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "element": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "entry": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "article": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "object": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "piece": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "token": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.qty": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Qty"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "qty": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.price_point_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Price Point Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "price point name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "point": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "price point": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "point name": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "price point nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "price point title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "price point label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "price point tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "point nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "point title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "point label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "point tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "price opinion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "price fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.sku": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "SKU"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sku": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.unit_price": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Unit Price"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "unit price": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "price": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "module price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "element price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "entity price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "group price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "component price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "constituent price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "item price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "part price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "section price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "unit value": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.gross_sale": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Gross Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gross sale": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sale": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "aggregate sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.647
+			          }
+			        },
+			        {
+			          "overall sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.647
+			          }
+			        },
+			        {
+			          "whole sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.647
+			          }
+			        },
+			        {
+			          "sum sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "total sale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "gross auction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "auction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "gross transaction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "gross deal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "gross trade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.discount": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Discounts"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "discount": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "reduction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "markdown": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "concession": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "deduction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "rebate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.net_sale": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Net Sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "net sale": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sale": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "net auction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "auction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "net transaction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "net deal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "net trade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "net vending": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "net retailing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "net selling": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        },
+			        {
+			          "deal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "trade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.tax": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Tax"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tax": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "duty": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "levy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "toll": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "due": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "excise": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "tariff": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.total_collected": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Total Collected"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total collected": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate collected": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "overall collected": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.transaction_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Transaction ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "transaction ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "transaction": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "transaction identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "transaction identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "transaction identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "transaction credential": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "operation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "deal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "business": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "contract": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "matter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.payment_method": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Payment Method"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "payment method": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "method": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "payment technique": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "payment system": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "payment manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "payment mode": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "technique": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "system": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "mode": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "payment way": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "payment process": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.device_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Device Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "device name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "device": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "device nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "device title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "device label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "device tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "stratagem": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "ruse": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "ploy": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "expedient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "maneuver": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "trick": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.location": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Location"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "location": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "locality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "placement": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "scene": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "venue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "address": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "place": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "position": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "setting": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "site": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "spot": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.customer_ID": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Customer ID"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "customer ID": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "customer": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "customer identification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "customer identity": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "customer identifier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "client": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "consumer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "user": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "buyer": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "patron": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "purchaser": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "shopper": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.event_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Event Type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "event type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "type": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "event category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "event genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "event manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "event variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "event brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "event class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "event kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.unit_cost": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Unit Cost"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "unit cost": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "cost": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "module cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "element cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "entity cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "group cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "component cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "constituent cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "item cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "part cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "section cost": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "unit charge": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.gross_profit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Gross Profit"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gross profit": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "profit": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "aggregate profit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.647
+			          }
+			        },
+			        {
+			          "overall profit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.647
+			          }
+			        },
+			        {
+			          "whole profit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.647
+			          }
+			        },
+			        {
+			          "sum profit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "total profit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "gross income": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "gross revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "income": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "revenue": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "gross turnover": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.jahr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Jahr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "jahr": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.monat": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Monat"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "monat": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.quartal": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Quartal"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quartal": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.wochentag": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Wochentag"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "wochentag": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.stunde": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Stunde"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "stunde": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.ist_retoure": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Ist_Retoure"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ist retoure": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ist_Retoure": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.hat_rabatt": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Hat_Rabatt"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hat rabatt": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Hat_Rabatt": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.rabatt_quote": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Rabatt_Quote"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rabatt quote": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Rabatt_Quote": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "rabatt quotation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "rabatt appraisal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "rabatt estimation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "rabatt assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "rabatt estimate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "rabatt price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "rabatt costing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "rabatt figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "rabatt citation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "rabatt line": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.marge_prozent": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Marge_Prozent"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "marge prozent": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Marge_Prozent": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.wochentag_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Wochentag Name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "wochentag name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "wochentag nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "wochentag title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "wochentag label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "wochentag tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "Wochentag": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.nettoumsatz": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Nettoumsatz"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nettoumsatz": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.rohertrag": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Rohertrag"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rohertrag": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.marge_": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Marge %"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "marge %": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "marge percentage": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "marge pct": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.rabatte": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Rabatte"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rabatte": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.rabatt__vom_rohertrag": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Rabatt % vom Rohertrag"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rabatt % vom rohertrag": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rabatt percentage vom rohertrag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "rabatt pct vom rohertrag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.rabattquote": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Rabattquote"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rabattquote": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "retail_sale_clean.retourenquote": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "retail_sales_clean",
+			          "ConceptualProperty": "Retourenquote"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "retourenquote": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "retail_sale_clean_is_expensive": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.unit_price": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.unit_price"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "retail_sale_clean.unit_price"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "unit_price_indicates_how_expensive_retail_sale_clean_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.unit_price"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_unit_prices"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_is_expensive1": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.unit_cost": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.unit_cost"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Adjectives": [
+			              {
+			                "expensive": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "cheap": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "retail_sale_clean.unit_cost"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "unit_cost_indicates_how_expensive_retail_sale_clean_are"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.unit_cost"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_unit_costs"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_in_location": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.location": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.location"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "retail_sale_clean.location"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "retail_sale_clean.location"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_are_in_locations"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_date": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.date": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_dates"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_time": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.time": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.time"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.time"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_times"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_time_zone": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.time_zone": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.time_zone"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.time_zone"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_time_zones"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_category": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.category": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.category"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.category"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_categories"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_item": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.item": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.item"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.item"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_items"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_qty": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.qty": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.qty"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.qty"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_qties"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_price_point_name": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.price_point_name": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.price_point_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.price_point_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_price_point_names"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_sku": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.sku": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.sku"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.sku"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_skus"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_gross_sale": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.gross_sale": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.gross_sale"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.gross_sale"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_gross_sales"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_discount": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.discount": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.discount"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.discount"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_discounts"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_net_sale": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.net_sale": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.net_sale"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.net_sale"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_net_sales"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_tax": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.tax": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.tax"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.tax"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_taxes"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_total_collected": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.total_collected": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.total_collected"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.total_collected"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_total_collected"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_transaction_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.transaction_ID": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.transaction_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.transaction_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_transaction_ID"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_payment_method": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.payment_method": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.payment_method"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.payment_method"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_payment_methods"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_device_name": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.device_name": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.device_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.device_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_device_names"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_location": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.location": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.location"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.location"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_locations"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_customer_ID": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.customer_ID": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.customer_ID"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.customer_ID"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_customer_ID"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_event_type": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.event_type": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.event_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.event_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_event_types"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_gross_profit": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.gross_profit": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.gross_profit"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.gross_profit"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_gross_profits"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_jahr": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.jahr": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.jahr"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.jahr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_jahrs"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_monat": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.monat": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.monat"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_monats"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_quartal": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.quartal": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.quartal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_quartals"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_wochentag": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.wochentag": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.wochentag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.wochentag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_wochentags"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_stunde": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.stunde": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.stunde"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.stunde"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_stundes"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_ist_retoure": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.ist_retoure": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.ist_retoure"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.ist_retoure"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_ist_retoures"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_hat_rabatt": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.hat_rabatt": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.hat_rabatt"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.hat_rabatt"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_hat_rabatts"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_rabatt_quote": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.rabatt_quote": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.rabatt_quote"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.rabatt_quote"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_rabatt_quotes"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_marge_prozent": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.marge_prozent": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.marge_prozent"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.marge_prozent"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_marge_prozents"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_wochentag_name": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.wochentag_name": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.wochentag_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.wochentag_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_wochentag_names"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_nettoumsatz": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.nettoumsatz": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.nettoumsatz"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.nettoumsatz"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_nettoumsatz"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_rohertrag": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.rohertrag": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.rohertrag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.rohertrag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_rohertrag"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_marge_": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.marge_": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.marge_"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.marge_"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_marge_"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_rabatte": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.rabatte": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.rabatte"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.rabatte"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_rabatte"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_rabatt__vom_rohertrag": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.rabatt__vom_rohertrag": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.rabatt__vom_rohertrag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.rabatt__vom_rohertrag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_rabatt__vom_rohertrag"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_rabattquote": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.rabattquote": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.rabattquote"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.rabattquote"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_rabattquote"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_has_retourenquote": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean": {
+			          "Target": {
+			            "Entity": "retail_sale_clean"
+			          }
+			        },
+			        "retail_sale_clean.retourenquote": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.retourenquote"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.retourenquote"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "retail_sale_clean_have_retourenquote"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_date_has_datumshierarchie": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean.date": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date"
+			          }
+			        },
+			        "retail_sale_clean.date.datumshierarchie": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.datumshierarchie"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.date.datumshierarchie"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dates_have_datumshierarchies"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_date_datumshierarchie_has_retail_sale_clean_date_jahr": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean.date.datumshierarchie": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.datumshierarchie"
+			          }
+			        },
+			        "retail_sale_clean.date.jahr": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.jahr"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date.datumshierarchie"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.date.jahr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumshierarchies_have_jahrs"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_date_datumshierarchie_has_retail_sale_clean_date_quartal": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean.date.datumshierarchie": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.datumshierarchie"
+			          }
+			        },
+			        "retail_sale_clean.date.quartal": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.quartal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date.datumshierarchie"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.date.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumshierarchies_have_quartals"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_date_datumshierarchie_has_retail_sale_clean_date_monat": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean.date.datumshierarchie": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.datumshierarchie"
+			          }
+			        },
+			        "retail_sale_clean.date.monat": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.monat"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date.datumshierarchie"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.date.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumshierarchies_have_monats"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_date_datumshierarchie_has_retail_sale_clean_date_tag": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean.date.datumshierarchie": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.datumshierarchie"
+			          }
+			        },
+			        "retail_sale_clean.date.tag": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.tag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date.datumshierarchie"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.date.tag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "datumshierarchies_have_tags"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_date_jahr_has_retail_sale_clean_date_quartal": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean.date.jahr": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.jahr"
+			          }
+			        },
+			        "retail_sale_clean.date.quartal": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.quartal"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date.jahr"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.date.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "jahrs_have_quartals"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date.quartal"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.date.jahr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "quartals_have_jahrs"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date.quartal"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "retail_sale_clean.date.jahr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "quartals_are_in_jahrs"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_date_quartal_has_retail_sale_clean_date_monat": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean.date.quartal": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.quartal"
+			          }
+			        },
+			        "retail_sale_clean.date.monat": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.monat"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date.quartal"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.date.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "quartals_have_monats"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date.monat"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.date.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "monats_have_quartals"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date.monat"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "retail_sale_clean.date.quartal"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "monats_are_in_quartals"
+			        }
+			      ]
+			    },
+			    "retail_sale_clean_date_monat_has_retail_sale_clean_date_tag": {
+			      "Binding": {
+			        "ConceptualEntity": "retail_sales_clean"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "retail_sale_clean.date.monat": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.monat"
+			          }
+			        },
+			        "retail_sale_clean.date.tag": {
+			          "Target": {
+			            "Entity": "retail_sale_clean.date.tag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date.monat"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.date.tag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "monats_have_tags"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date.tag"
+			            },
+			            "Object": {
+			              "Role": "retail_sale_clean.date.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tags_have_monats"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "retail_sale_clean.date.tag"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "retail_sale_clean.date.monat"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tags_are_in_monats"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+
