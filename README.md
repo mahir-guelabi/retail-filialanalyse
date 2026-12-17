@@ -73,6 +73,74 @@ Datenaufbereitung und Kennzahlenberechnung mit Python (pandas), SQL-Analysen mit
 | 4 | Frequenz kleiner Filialen | Standort- und Marketingmaßnahmen |
 | 5 | Retouren | Prozessprüfung, saisonale Kapazität |
 
+## 📈 Power BI Dashboard
+
+![Dashboard Überblick](reports/figures/dashboard_1_ueberblick.png)
+
+**Fragestellung:** Wie lassen sich die zentralen Kennzahlen der Analyse (Umsatz, Marge, Rabatte, Saisonalität, Retouren) für die Geschäftsführung auf einen Blick darstellen und interaktiv auswerten?
+
+**Datenquelle:** `data/processed/retail_sales_clean.parquet` – die in Notebook 01 aufbereitete Tabelle (970.838 Verkaufspositionen, 31 Spalten).
+
+**Vorgehen:**
+- **Power Query:** Die Parquet-Datei wird über den Parameter `DataPath` geladen, sodass der Ordnerpfad an einer Stelle angepasst werden kann.
+- **Datenmodell:** Eine flache Faktentabelle (`retail_sales_clean`) mit Filiale, Kategorie, Artikel, Datum, Wochentag, Stunde und allen Beträgen.
+- **DAX:** Kennzahlen als Measures, dazu eine berechnete Spalte `Wochentag Name` (Mo–So), sortiert nach `Wochentag`.
+
+**Wichtige DAX-Measures:**
+```dax
+Nettoumsatz = SUM(retail_sales_clean[Net Sales])
+
+Rohertrag = SUM(retail_sales_clean[Gross Profit])
+
+Marge % = DIVIDE([Rohertrag], [Nettoumsatz])
+
+Rabatte =
+-CALCULATE(
+    SUM(retail_sales_clean[Discounts]),
+    retail_sales_clean[Ist_Retoure] = FALSE()
+)
+
+Rabatt % vom Rohertrag =
+DIVIDE(
+    [Rabatte],
+    CALCULATE([Rohertrag], retail_sales_clean[Ist_Retoure] = FALSE())
+)
+
+Rabattquote =
+DIVIDE(
+    [Rabatte],
+    CALCULATE(SUM(retail_sales_clean[Gross Sales]), retail_sales_clean[Ist_Retoure] = FALSE())
+)
+
+Retourenquote =
+DIVIDE(
+    CALCULATE(COUNTROWS(retail_sales_clean), retail_sales_clean[Ist_Retoure] = TRUE()),
+    CALCULATE(SUM(retail_sales_clean[Qty]), retail_sales_clean[Ist_Retoure] = FALSE())
+)
+```
+Rabatte sind in den Rohdaten negativ gebucht; das Vorzeichen wird im Measure gedreht. Retouren sind eigene Zeilen und werden deshalb bei Rabatten ausgeschlossen. Die Retourenquote setzt die Retourenpositionen ins Verhältnis zu den verkauften Stück.
+
+### Seite 1 – Überblick
+Nettoumsatz **46,60 Mio. USD**, Rohertrag **25,78 Mio. USD**, Marge **55,34 %**. Das Filialdiagramm zeigt die drei Gruppen (6 große, 12 mittlere, 12 kleine Filialen); Apparel und Footwear tragen den größten Umsatz.
+
+### Seite 2 – Rabatte
+![Dashboard Rabatte](reports/figures/dashboard_2_rabatte.png)
+
+Rabatte von **2,67 Mio. USD** entsprechen **10,28 %** des Rohertrags. Die Rabattquote liegt in allen Kategorien bei 5,3–5,6 % des Bruttoumsatzes – kaum Unterschiede, also keine gezielte Steuerung.
+
+### Seite 3 – Saisonalität
+![Dashboard Saisonalität](reports/figures/dashboard_3_saisonalitaet.png)
+
+Die Heatmap bestätigt das Muster aus der Analyse: Spitzenzeit ist **Samstag 13–15 Uhr** (rund 1,18 Mio. USD Nettoumsatz um 14 Uhr), die schwächsten Zeiten liegen werktags ab 19 Uhr.
+
+### Seite 4 – Retouren
+![Dashboard Retouren](reports/figures/dashboard_4_retouren.png)
+
+Retourenquote gesamt **0,80 %**; im Dezember steigt sie auf **1,24 %**, in den übrigen Monaten liegt sie zwischen 0,67 % und 0,88 %.
+
+### Dashboard öffnen
+Das Dashboard liegt als Power-BI-Projekt vor (`retail-dashboard.pbip`) und lässt sich mit Power BI Desktop öffnen. Die Datendatei wird nicht mitgeliefert (siehe Setup, Notebook 01 erzeugt sie). Beim ersten Öffnen den Parameter `DataPath` anpassen: **Start → Daten transformieren → Parameter verwalten → `DataPath`** auf den lokalen Ordner `data\processed\` setzen (mit abschließendem Backslash) und anschließend **Aktualisieren** wählen.
+
 ## 🔍 Datenqualität
 
 Da der Datensatz synthetisch ist, wurde er vor der Analyse systematisch geprüft (Notebook 01): Duplikate, Rechenlogik aller Beträge, Wertebereiche, Stammdaten, Bonstruktur sowie Zeit- und Kundenlogik. Ergebnis: keine Zeile musste entfernt werden. Bekannte Eigenschaften des Generators, die bei der Interpretation berücksichtigt wurden:
