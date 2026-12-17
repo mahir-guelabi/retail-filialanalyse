@@ -78,6 +78,10 @@ Datenaufbereitung und Kennzahlenberechnung mit Python (pandas), SQL-Analysen mit
 - **Echte Kassendaten:** Die Analyse mit realen Daten wiederholen. Der Datensatz ist synthetisch, deshalb waren Kunden- und Stundenanalysen nur eingeschränkt oder gar nicht möglich (siehe Datenqualität).
 - **Kundenanalyse:** Mit verlässlichen Kundennummern Wiederkäufer und Kundentreue untersuchen.
 
+## 🎤 Abschlusspräsentation
+
+📄 [Präsentation als PDF (16 Folien)](reports/Filialanalyse_Abschlusspraesentation.pdf)
+
 ## 📈 Power BI Dashboard
 
 ![Dashboard Überblick](reports/figures/dashboard_1_ueberblick.png)
